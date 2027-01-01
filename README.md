@@ -1,5 +1,7 @@
 # rag-eval-harness
 
+[![CI](https://github.com/mueezahmed455/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/rag-eval-harness/actions/workflows/ci.yml)
+
 Minimal, dependency-free Python evaluation harness for comparing RAG chunking strategies and retrieval quality offline.
 
 ## Scope Note
